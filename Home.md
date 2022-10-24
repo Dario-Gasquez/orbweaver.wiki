@@ -4,7 +4,6 @@
 * [Purpose](#purpose)
 * [Description](#description)
     * [Class Diagram](#class-diagram)
-
     * [Appendix A: Troubleshooting](#appendix-a-troubleshooting)
 
 ## Purpose
