@@ -9,7 +9,7 @@
 Describe the design and functionality the iOS Orbweaver networking library provides.
 
 ## Description
-The Orbweaver library provided HTTP based networking services both for UIKit as well as SwiftUI/Combine applications. It's build on top of the following technologies provided by the iOS SDK:
+The Orbweaver library provides HTTP based networking services both for UIKit as well as SwiftUI/Combine applications. It's build on top of the following technologies provided by the iOS SDK:
 - [URLSession](https://developer.apple.com/documentation/foundation/urlsession)
 - [Operation](https://developer.apple.com/documentation/foundation/operation) (UIKit based networking) 
 - [OperationQueue](https://developer.apple.com/documentation/foundation/operationqueue) (UIKit based networking) 
